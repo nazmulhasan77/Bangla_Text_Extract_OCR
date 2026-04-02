@@ -1,0 +1,7 @@
+easyocr
+opencv-python
+pillow
+pyperclip
+keyboard
+mss
+numpy
